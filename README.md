@@ -26,7 +26,7 @@ It uses React Flow for the canvas and connects to the Valyx workflow API.
 
 How to run-
 
-git clone git@github.com:jyotiGoyal16/valyx-workflow.git
-cd my-app
-npm install
-npm run dev
+- git clone git@github.com:jyotiGoyal16/valyx-workflow.git
+- cd my-app
+- npm install
+- npm run dev
